@@ -1,6 +1,7 @@
 # Repo-specific Codex MCP servers (moved out of global ~/.codex/config.toml).
 
 [mcp_servers.saxo-bank-live]
+enabled = true
 command = "/opt/homebrew/bin/uv"
 args = ["run", "--project", "/Volumes/ssd_1/Repositories/saxo-bank-mcp", "saxo-bank-mcp", "--transport", "stdio"]
 cwd = "/Volumes/ssd_1/Repositories/saxo-bank-mcp"
