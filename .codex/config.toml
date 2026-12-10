@@ -1,0 +1,16 @@
+# Repo-specific Codex MCP servers (moved out of global ~/.codex/config.toml).
+
+[mcp_servers.saxo-bank-live]
+command = "/opt/homebrew/bin/uv"
+args = ["run", "--project", "/Volumes/ssd_1/Repositories/saxo-bank-mcp", "saxo-bank-mcp", "--transport", "stdio"]
+cwd = "/Volumes/ssd_1/Repositories/saxo-bank-mcp"
+startup_timeout_sec = 60
+tool_timeout_sec = 60
+
+[mcp_servers.saxo-bank-live.env]
+SAXO_MCP_ENVIRONMENT = "LIVE"
+SAXO_MCP_ENABLE_LIVE_READS = "1"
+SAXO_MCP_LIVE_CREDENTIAL_FILE = "/Users/user/.config/saxo-bank-mcp/saxo_bank_mcp_LIVE_credentials.txt"
+SAXO_MCP_LIVE_TOKEN_CACHE_PATH = "/Users/user/.local/state/saxo-bank-mcp/live-token.json"
+SAXO_MCP_LIVE_REDIRECT_URI = "http://localhost:8080/callback"
+SAXO_MCP_ENABLE_LIVE_WRITES = "I_UNDERSTAND_REAL_MONEY_RISK"
